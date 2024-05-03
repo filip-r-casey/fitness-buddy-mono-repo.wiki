@@ -4,7 +4,7 @@
 |basic form, reporting||
 |Data collection||
 |Data analyzer||
-|Unit tests||
+|Unit tests|https://github.com/filip-r-casey/fitness-buddy-mono-repo/blob/main/tests/test_unit.py#L20|
 |Data persistence||
 |any data store||
 |Rest collaboration internal or API endpoint||
